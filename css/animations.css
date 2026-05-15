@@ -1,0 +1,72 @@
+/* Base states for GSAP animations */
+.reveal-text {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.reveal-text .line {
+  overflow: hidden;
+}
+
+.reveal-text .word {
+  transform: translateY(100%);
+  display: inline-block;
+  opacity: 0;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.scale-up {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.parallax-img {
+  transform: scale(1.2);
+  transform-origin: center;
+}
+
+/* Image masking */
+.mask-reveal {
+  position: relative;
+  overflow: hidden;
+}
+
+.mask-reveal::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-dark);
+  transform-origin: right;
+  z-index: 1;
+}
+
+.mask-reveal.revealed::after {
+  animation: maskSlide 1.5s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+@keyframes maskSlide {
+  0% { transform: scaleX(1); transform-origin: right; }
+  100% { transform: scaleX(0); transform-origin: right; }
+}
+
+/* Magnetic effect utility wrapper */
+.magnetic-wrap {
+  display: inline-block;
+}
+
+/* Hover Distortions on images (simple CSS version) */
+.hover-distort {
+  filter: grayscale(20%) sepia(10%);
+  transition: filter 0.5s ease, transform 0.5s ease;
+}
+
+.hover-distort:hover {
+  filter: grayscale(0%) sepia(0%);
+  transform: scale(1.02);
+}

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | The Journal</title>
+  <meta name="description" content="Read stories, insights, and guides from Ananda on luxury Indian travel, spirituality, and culture.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&q=80&w=1600') center/cover;
+      text-align: center;
+    }
+    
+    /* Featured Post */
+    .featured-post {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: var(--spacing-lg);
+      align-items: center;
+      margin: var(--spacing-xl) 0;
+      background: var(--color-dark-gray);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+    }
+    .featured-img {
+      height: 100%;
+      min-height: 400px;
+    }
+    .featured-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .featured-content {
+      padding: var(--spacing-lg);
+    }
+    .post-category {
+      color: var(--color-gold);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+      display: inline-block;
+    }
+    .featured-title {
+      font-size: 2.5rem;
+      color: var(--color-ivory);
+      margin-bottom: 1rem;
+      font-family: var(--font-heading);
+    }
+    .post-excerpt {
+      color: var(--color-text-muted);
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+    .post-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .author-img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .author-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .author-name {
+      color: var(--color-ivory);
+      font-size: 0.9rem;
+    }
+    .post-date {
+      color: var(--color-text-muted);
+      font-size: 0.8rem;
+    }
+
+    /* Grid Posts */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--spacing-lg);
+      margin-bottom: var(--spacing-xxl);
+    }
+    
+    .blog-card {
+      background: var(--color-dark-gray);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      transition: transform 0.3s;
+    }
+    .blog-card:hover {
+      transform: translateY(-10px);
+    }
+    .blog-card-img {
+      height: 250px;
+      overflow: hidden;
+    }
+    .blog-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .blog-card:hover .blog-card-img img {
+      transform: scale(1.05);
+    }
+    .blog-card-content {
+      padding: 1.5rem;
+    }
+    .blog-card-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      color: var(--color-ivory);
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    @media (max-width: 992px) {
+      .featured-post { grid-template-columns: 1fr; }
+      .featured-img { min-height: 300px; }
+      .blog-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .blog-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">The</span> <span class="word">Journal</span></h1>
+        <p class="section-subtitle fade-up">Stories, insights, and luxury travel guides.</p>
+      </div>
+    </header>
+    
+    <section class="section container">
+      
+      <!-- Featured Post -->
+      <article class="featured-post fade-up">
+        <div class="featured-img hover-distort">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&q=80&w=1200" alt="Taj Mahal">
+        </div>
+        <div class="featured-content">
+          <span class="post-category">Heritage Stays</span>
+          <h2 class="featured-title">Waking Up Next to the Taj Mahal: The Ultimate Royal Experience</h2>
+          <p class="post-excerpt">Discover what it means to spend the night in the resplendent Amarvilas, where every single room offers an uninterrupted view of the world's most famous monument to love, combined with unparalleled Mughal-inspired hospitality.</p>
+          <div class="post-meta">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=100" alt="Author" class="author-img">
+            <div class="author-info">
+              <span class="author-name">Aanya Sharma</span>
+              <span class="post-date">October 12, 2026</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Blog Grid -->
+      <div class="blog-grid">
+        
+        <article class="blog-card fade-up">
+          <div class="blog-card-img">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&q=80&w=800" alt="Kerala">
+          </div>
+          <div class="blog-card-content">
+            <span class="post-category">Wellness</span>
+            <h3 class="blog-card-title">The Healing Power of Authentic Ayurveda in Kerala</h3>
+            <p class="post-excerpt" style="font-size:0.9rem; margin-bottom:1.5rem;">How ancient science and the tranquil backwaters converge to restore your body and soul.</p>
+            <div class="post-meta">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=100" alt="Author" class="author-img">
+              <div class="author-info">
+                <span class="author-name">Priya Patel</span>
+                <span class="post-date">September 28, 2026</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="blog-card fade-up" style="transition-delay: 0.2s;">
+          <div class="blog-card-img">
+            <img src="https://images.unsplash.com/photo-1601058097561-1cede61ebdc8?auto=format&fit=crop&q=80&w=800" alt="Varanasi">
+          </div>
+          <div class="blog-card-content">
+            <span class="post-category">Spiritual Journeys</span>
+            <h3 class="blog-card-title">A Guide to the Sacred Ghats of Varanasi</h3>
+            <p class="post-excerpt" style="font-size:0.9rem; margin-bottom:1.5rem;">Navigating the spiritual epicentre of India with grace, insight, and luxury guidance.</p>
+            <div class="post-meta">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100" alt="Author" class="author-img">
+              <div class="author-info">
+                <span class="author-name">Devendra Rajput</span>
+                <span class="post-date">September 15, 2026</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="blog-card fade-up" style="transition-delay: 0.4s;">
+          <div class="blog-card-img">
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f39ce9b1?auto=format&fit=crop&q=80&w=800" alt="Cuisine">
+          </div>
+          <div class="blog-card-content">
+            <span class="post-category">Culinary</span>
+            <h3 class="blog-card-title">Dining like a Maharaja: The Secrets of Royal Kitchens</h3>
+            <p class="post-excerpt" style="font-size:0.9rem; margin-bottom:1.5rem;">Exploring the opulent, slow-cooked delicacies crafted exclusively for Indian royalty.</p>
+            <div class="post-meta">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=100" alt="Author" class="author-img">
+              <div class="author-info">
+                <span class="author-name">Vikram Mehta</span>
+                <span class="post-date">August 30, 2026</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      
+      <div style="text-align: center; margin-top: 3rem;" class="fade-up">
+        <button class="btn interactive">Load More Stories</button>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Journeys</h4>
+          <ul>
+            <li><a href="destinations.html" class="interactive">Destinations</a></li>
+            <li><a href="experiences.html" class="interactive">Experiences</a></li>
+            <li><a href="culture.html" class="interactive">Culture & Heritage</a></li>
+            <li><a href="gallery.html" class="interactive">Visual Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Ananda</h4>
+          <ul>
+            <li><a href="about.html" class="interactive">Our Story</a></li>
+            <li><a href="about.html" class="interactive">Leadership</a></li>
+            <li><a href="blog.html" class="interactive" style="color:var(--color-gold);">The Journal (Blog)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | Bespoke Experiences</title>
+  <meta name="description" content="Discover our curated luxury experiences, from Royal Palace Stays to Himalayan Escapes.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1590766940554-638c41551b9e?auto=format&fit=crop&q=80&w=1600') center/cover;
+      text-align: center;
+    }
+    
+    .experiences-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-xxl);
+      margin: var(--spacing-xl) 0;
+    }
+
+    .experience-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-lg);
+      align-items: stretch;
+    }
+
+    .experience-row:nth-child(even) {
+      direction: rtl;
+    }
+    .experience-row:nth-child(even) > * {
+      direction: ltr;
+    }
+
+    .experience-img {
+      border-radius: 8px;
+      overflow: hidden;
+      height: 100%;
+      min-height: 500px;
+    }
+    .experience-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .experience-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 2rem 0;
+    }
+
+    .experience-title {
+      font-size: 2.5rem;
+      color: var(--color-ivory);
+      margin-bottom: 1rem;
+    }
+
+    .experience-desc {
+      color: var(--color-text-muted);
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .features-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--color-gold);
+    }
+    .feature-item::before {
+      content: '✦';
+      font-size: 0.8rem;
+    }
+
+    .pricing-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      padding: 1.5rem;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+    .price-amount {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      color: var(--color-ivory);
+    }
+    .price-label {
+      color: var(--color-text-muted);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    @media (max-width: 992px) {
+      .experience-row { grid-template-columns: 1fr; }
+      .experience-img { min-height: 300px; }
+      .pricing-card { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive" style="color:var(--color-gold);">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">Bespoke</span> <span class="word">Experiences</span></h1>
+        <p class="section-subtitle fade-up">Curated journeys designed to elevate the soul.</p>
+      </div>
+    </header>
+    
+    <section class="section container">
+      <div class="experiences-list">
+        
+        <!-- Experience 1 -->
+        <div class="experience-row fade-up">
+          <div class="experience-img mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&q=80&w=1000" alt="Royal Palace Stay">
+          </div>
+          <div class="experience-content">
+            <h2 class="experience-title">Royal Palace Stays</h2>
+            <p class="experience-desc">Step back in time and live like Indian royalty. We offer exclusive access to meticulously restored palaces and forts across Rajasthan. Experience unparalleled aristocratic hospitality, private courtyards, and rooms adorned with authentic vintage artifacts.</p>
+            <div class="features-list">
+              <span class="feature-item">Private Butler Service</span>
+              <span class="feature-item">Heritage Suite</span>
+              <span class="feature-item">Royal Welcome</span>
+              <span class="feature-item">Bespoke Dining</span>
+            </div>
+            <div class="pricing-card">
+              <div>
+                <div class="price-amount">From $1,200</div>
+                <div class="price-label">Per Night / Couple</div>
+              </div>
+              <a href="booking.html" class="btn btn-solid interactive">Reserve</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="experience-row fade-up">
+          <div class="experience-img mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=1000" alt="Ayurveda Wellness">
+          </div>
+          <div class="experience-content">
+            <h2 class="experience-title">Ayurvedic Wellness Retreat</h2>
+            <p class="experience-desc">Restore balance to your body, mind, and spirit with authentic Ayurvedic therapies in the tranquil settings of Kerala. Conducted by master practitioners, our treatments utilize rare Himalayan herbs and customized holistic healing programs.</p>
+            <div class="features-list">
+              <span class="feature-item">Dosha Consultation</span>
+              <span class="feature-item">Daily Treatments</span>
+              <span class="feature-item">Organic Diet</span>
+              <span class="feature-item">Meditation Sessions</span>
+            </div>
+            <div class="pricing-card">
+              <div>
+                <div class="price-amount">From $3,500</div>
+                <div class="price-label">7-Day Program / Person</div>
+              </div>
+              <a href="booking.html" class="btn btn-solid interactive">Reserve</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="experience-row fade-up">
+          <div class="experience-img mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&q=80&w=1000" alt="Desert Experience">
+          </div>
+          <div class="experience-content">
+            <h2 class="experience-title">Thar Desert Expedition</h2>
+            <p class="experience-desc">A nomadic journey wrapped in absolute luxury. Traverse the golden dunes of the Thar desert on private camel safaris, followed by a stay in ultra-luxurious tented camps under a canopy of endless stars.</p>
+            <div class="features-list">
+              <span class="feature-item">Luxury Tented Camp</span>
+              <span class="feature-item">Private Safari</span>
+              <span class="feature-item">Folk Performances</span>
+              <span class="feature-item">Dune Dining</span>
+            </div>
+            <div class="pricing-card">
+              <div>
+                <div class="price-amount">From $850</div>
+                <div class="price-label">Per Night / Couple</div>
+              </div>
+              <a href="booking.html" class="btn btn-solid interactive">Reserve</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 4 -->
+        <div class="experience-row fade-up">
+          <div class="experience-img mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1601058097561-1cede61ebdc8?auto=format&fit=crop&q=80&w=1000" alt="Spiritual Journey">
+          </div>
+          <div class="experience-content">
+            <h2 class="experience-title">Sacred Spiritual Journeys</h2>
+            <p class="experience-desc">Guided explorations of India's most profound spiritual epicenters, including Varanasi and Rishikesh. Participate in private Aarti ceremonies, engage with local monks, and find stillness in ancient temples.</p>
+            <div class="features-list">
+              <span class="feature-item">Private Guide</span>
+              <span class="feature-item">Exclusive Temple Access</span>
+              <span class="feature-item">Ghat Boat Ride</span>
+              <span class="feature-item">Spiritual Mentorship</span>
+            </div>
+            <div class="pricing-card">
+              <div>
+                <div class="price-amount">From $1,500</div>
+                <div class="price-label">3-Day Experience</div>
+              </div>
+              <a href="booking.html" class="btn btn-solid interactive">Reserve</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 5 -->
+        <div class="experience-row fade-up">
+          <div class="experience-img mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&q=80&w=1000" alt="Himalayan Escape">
+          </div>
+          <div class="experience-content">
+            <h2 class="experience-title">Himalayan Escapes</h2>
+            <p class="experience-desc">Retreat to the 'Roof of the World'. Stay in exclusive high-altitude lodges providing majestic views of snow-capped peaks. Perfect for those seeking absolute isolation, crisp mountain air, and raw natural beauty.</p>
+            <div class="features-list">
+              <span class="feature-item">Mountain Lodge</span>
+              <span class="feature-item">Guided Treks</span>
+              <span class="feature-item">Bonfire Evenings</span>
+              <span class="feature-item">Helicopter Transfers</span>
+            </div>
+            <div class="pricing-card">
+              <div>
+                <div class="price-amount">From $2,200</div>
+                <div class="price-label">Per Night / Couple</div>
+              </div>
+              <a href="booking.html" class="btn btn-solid interactive">Reserve</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 6 -->
+        <div class="experience-row fade-up">
+          <div class="experience-img mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f39ce9b1?auto=format&fit=crop&q=80&w=1000" alt="Luxury Dining">
+          </div>
+          <div class="experience-content">
+            <h2 class="experience-title">Royal Culinary Journeys</h2>
+            <p class="experience-desc">Embark on a gastronomic adventure exploring the secret recipes of Mughal kitchens and royal households. Featuring private chef's tables, ingredient sourcing tours in local spice markets, and majestic dining settings.</p>
+            <div class="features-list">
+              <span class="feature-item">7-Course Tasting Menu</span>
+              <span class="feature-item">Wine Pairing</span>
+              <span class="feature-item">Market Tour</span>
+              <span class="feature-item">Cooking Masterclass</span>
+            </div>
+            <div class="pricing-card">
+              <div>
+                <div class="price-amount">From $450</div>
+                <div class="price-label">Per Person</div>
+              </div>
+              <a href="booking.html" class="btn btn-solid interactive">Reserve</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Journeys</h4>
+          <ul>
+            <li><a href="destinations.html" class="interactive">Destinations</a></li>
+            <li><a href="experiences.html" class="interactive">Experiences</a></li>
+            <li><a href="culture.html" class="interactive">Culture & Heritage</a></li>
+            <li><a href="gallery.html" class="interactive">Visual Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Ananda</h4>
+          <ul>
+            <li><a href="about.html" class="interactive">Our Story</a></li>
+            <li><a href="about.html" class="interactive">Leadership</a></li>
+            <li><a href="blog.html" class="interactive">The Journal (Blog)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* Dark luxury + earthy Indian tones */
+:root {
+  /* Colors */
+  --color-sandstone: #C4A484;
+  --color-saffron: #D96C06;
+  --color-saffron-light: #F08A24;
+  --color-gold: #B89745;
+  --color-ivory: #FDFBF7;
+  --color-forest: #2E4530;
+  --color-dark: #0A0A0A;
+  --color-dark-gray: #1C1C1C;
+  --color-text: #E8E5DF;
+  --color-text-muted: #A09D98;
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(28, 28, 28, 0.4);
+  --glass-border: rgba(184, 151, 69, 0.15);
+  
+  /* Typography */
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Outfit', sans-serif;
+  
+  /* Transitions */
+  --transition-smooth: cubic-bezier(0.77, 0, 0.175, 1);
+  --transition-slow: 0.8s var(--transition-smooth);
+  --transition-fast: 0.3s var(--transition-smooth);
+  
+  /* Spacing */
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+  --spacing-xxl: 12rem;
+  
+  /* Z-index */
+  --z-negative: -1;
+  --z-base: 0;
+  --z-nav: 100;
+  --z-cursor: 9999;
+  --z-preloader: 10000;
+}
+
+[data-theme="light"] {
+  --color-dark: #FDFBF7;
+  --color-dark-gray: #F0EAE1;
+  --color-text: #0A0A0A;
+  --color-text-muted: #4A4A4A;
+  --color-ivory: #1C1C1C;
+  
+  --glass-bg: rgba(253, 251, 247, 0.6);
+  --glass-border: rgba(184, 151, 69, 0.3);
+}

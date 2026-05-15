@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | Culture & Heritage</title>
+  <meta name="description" content="Immerse yourself in India's profound culture, from ancient architecture to vibrant festivals.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(rgba(10, 10, 10, 0.6), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&q=80&w=1600') center/cover;
+      text-align: center;
+    }
+
+    .culture-section {
+      padding: var(--spacing-xxl) 0;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .culture-section:last-child {
+      border-bottom: none;
+    }
+
+    .culture-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-xl);
+      align-items: center;
+    }
+
+    .culture-grid.reverse {
+      direction: rtl;
+    }
+    .culture-grid.reverse > * {
+      direction: ltr;
+    }
+
+    .culture-text h2 {
+      font-size: 2.5rem;
+      color: var(--color-ivory);
+      margin-bottom: 1rem;
+    }
+    .culture-text p {
+      font-size: 1.1rem;
+      color: var(--color-text-muted);
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+
+    .culture-img-wrap {
+      border-radius: 4px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      position: relative;
+    }
+    .culture-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .art-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .art-item {
+      aspect-ratio: 1;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+    .art-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .art-item:hover img {
+      transform: scale(1.1);
+    }
+
+    @media (max-width: 992px) {
+      .culture-grid { grid-template-columns: 1fr; }
+      .art-gallery { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .art-gallery { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">Living</span> <span class="word">Heritage</span></h1>
+        <p class="section-subtitle fade-up">A tapestry woven with thousands of years of tradition.</p>
+      </div>
+    </header>
+    
+    <div class="container">
+      
+      <!-- Architecture -->
+      <section class="culture-section">
+        <div class="culture-grid">
+          <div class="culture-text fade-up">
+            <span class="section-subtitle">Stone & Spirit</span>
+            <h2>Architectural Marvels</h2>
+            <p>Indian architecture is a profound expression of devotion, power, and intricate craftsmanship. From the perfectly symmetrical marble of the Mughal era to the soaring, intricately carved gopurams of ancient Dravidian temples, every structure tells a story of the civilizations that built them.</p>
+            <p>At Ananda, our curated tours grant you exclusive access to these monuments, often outside of public hours, guided by expert historians who decode the poetry carved in stone.</p>
+          </div>
+          <div class="culture-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&q=80&w=1000" alt="Taj Mahal Architecture" class="parallax-img">
+          </div>
+        </div>
+      </section>
+
+      <!-- Festivals -->
+      <section class="culture-section">
+        <div class="culture-grid reverse">
+          <div class="culture-text fade-up">
+            <span class="section-subtitle">Vibrant Celebrations</span>
+            <h2>The Colors of India</h2>
+            <p>To experience India during a festival is to see the country's soul in full bloom. Whether it's the joyous throwing of colors during Holi, the millions of glowing lamps illuminating the night for Diwali, or the rhythmic drumbeats of the Pushkar Camel Fair, these celebrations are an explosion of life.</p>
+            <p>We craft itineraries that align with these monumental events, providing luxurious vantage points and private participation opportunities to experience the magic safely and intimately.</p>
+          </div>
+          <div class="culture-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1560053608-13721e0d69e8?auto=format&fit=crop&q=80&w=1000" alt="Indian Festival Diwali" class="parallax-img">
+          </div>
+        </div>
+      </section>
+
+      <!-- Art & Handicrafts -->
+      <section class="culture-section">
+        <div class="culture-grid">
+          <div class="culture-text fade-up">
+            <span class="section-subtitle">Generational Craft</span>
+            <h2>Art & Handicrafts</h2>
+            <p>The hands of Indian artisans carry the weight of centuries of inherited skill. Be it the delicate silk weaving of Banaras, the intricate block printing of Rajasthan, or the painstaking miniature paintings preserved by royal families, Indian handicrafts are world-renowned.</p>
+            <p>Our guests enjoy private workshops with master artisans, learning the history of these crafts and acquiring bespoke pieces directly from the creators.</p>
+          </div>
+          <div class="culture-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1605648916319-cf082f7524a1?auto=format&fit=crop&q=80&w=1000" alt="Indian Handicrafts" class="parallax-img">
+          </div>
+        </div>
+        
+        <div class="art-gallery fade-up">
+          <div class="art-item"><img src="https://images.unsplash.com/photo-1621539203975-f5b121ab9d45?auto=format&fit=crop&q=80&w=600" alt="Textiles"></div>
+          <div class="art-item"><img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&fit=crop&q=80&w=600" alt="Pottery"></div>
+          <div class="art-item"><img src="https://images.unsplash.com/photo-1590766940554-638c41551b9e?auto=format&fit=crop&q=80&w=600" alt="Painting"></div>
+        </div>
+      </section>
+
+      <!-- Cuisine -->
+      <section class="culture-section">
+        <div class="culture-grid reverse">
+          <div class="culture-text fade-up">
+            <span class="section-subtitle">Gastronomic Heritage</span>
+            <h2>Culinary Symphony</h2>
+            <p>Indian cuisine is not a single entity, but a vast, complex landscape of regional flavors, techniques, and philosophies. From the rich, slow-cooked gravies of the Mughal emperors to the delicate, coconut-infused seafood of the Malabar coast, food here is a religion.</p>
+            <p>We offer our guests exclusive access to royal kitchens, where hereditary chefs prepare multi-course tasting menus that map the culinary history of the subcontinent.</p>
+          </div>
+          <div class="culture-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f39ce9b1?auto=format&fit=crop&q=80&w=1000" alt="Indian Cuisine" class="parallax-img">
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Journeys</h4>
+          <ul>
+            <li><a href="destinations.html" class="interactive">Destinations</a></li>
+            <li><a href="experiences.html" class="interactive">Experiences</a></li>
+            <li><a href="culture.html" class="interactive">Culture & Heritage</a></li>
+            <li><a href="gallery.html" class="interactive">Visual Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Ananda</h4>
+          <ul>
+            <li><a href="about.html" class="interactive">Our Story</a></li>
+            <li><a href="about.html" class="interactive">Leadership</a></li>
+            <li><a href="blog.html" class="interactive">The Journal (Blog)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | Frequently Asked Questions</title>
+  <meta name="description" content="Find answers to common questions about booking, travel, and luxury experiences with Ananda.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-dark-gray);
+      text-align: center;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    
+    .faq-container {
+      max-width: 800px;
+      margin: var(--spacing-xxl) auto;
+    }
+
+    .faq-category {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      color: var(--color-gold);
+      margin: 3rem 0 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      margin-bottom: 1rem;
+    }
+
+    .accordion-header {
+      width: 100%;
+      text-align: left;
+      padding: 1.5rem 0;
+      background: transparent;
+      color: var(--color-ivory);
+      font-size: 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-family: var(--font-body);
+      transition: color 0.3s;
+    }
+
+    .accordion-header:hover {
+      color: var(--color-gold);
+    }
+
+    .accordion-icon {
+      position: relative;
+      width: 20px;
+      height: 20px;
+    }
+    .accordion-icon::before, .accordion-icon::after {
+      content: '';
+      position: absolute;
+      background: var(--color-gold);
+      transition: transform 0.3s ease;
+    }
+    .accordion-icon::before {
+      top: 50%; left: 0; width: 100%; height: 2px;
+      transform: translateY(-50%);
+    }
+    .accordion-icon::after {
+      top: 0; left: 50%; width: 2px; height: 100%;
+      transform: translateX(-50%);
+    }
+    
+    .accordion-item.active .accordion-icon::after {
+      transform: translateX(-50%) rotate(90deg);
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    
+    .accordion-body {
+      padding-bottom: 1.5rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">Frequently</span> <span class="word">Asked</span> <span class="word">Questions</span></h1>
+        <p class="section-subtitle fade-up">Everything you need to know for a seamless journey.</p>
+      </div>
+    </header>
+    
+    <section class="section container">
+      <div class="faq-container">
+        
+        <!-- Booking & Cancellation -->
+        <h2 class="faq-category fade-up">Booking & Cancellation</h2>
+        
+        <div class="accordion-item fade-up">
+          <button class="accordion-header interactive">
+            How far in advance should I book my luxury experience?
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              We recommend booking at least 3-6 months in advance, especially during the peak travel season from October to March. For highly exclusive experiences like private palace rentals or specialty wellness retreats, 6-9 months is advisable to ensure availability.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item fade-up">
+          <button class="accordion-header interactive">
+            What is your cancellation policy?
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Cancellations made 60 days prior to arrival receive a full refund minus a small administrative fee. Cancellations between 30-59 days incur a 50% charge. Unfortunately, cancellations made within 30 days of arrival are non-refundable. We highly recommend purchasing comprehensive travel insurance.
+            </div>
+          </div>
+        </div>
+
+        <!-- Experiences & Stays -->
+        <h2 class="faq-category fade-up">Experiences & Stays</h2>
+
+        <div class="accordion-item fade-up">
+          <button class="accordion-header interactive">
+            Are the itineraries fully customizable?
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Absolutely. While we offer curated foundation journeys, every aspect of your trip can be entirely bespoke. Our luxury travel curators will work closely with you to tailor destinations, pace, dining, and private access experiences to your exact preferences.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item fade-up">
+          <button class="accordion-header interactive">
+            Do you cater to specific dietary requirements?
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Yes. Our culinary teams across all partner properties and experiences are trained to accommodate all dietary requirements, including vegan, gluten-free, Jain, and specific food allergies, without compromising on the authentic flavors of Indian cuisine.
+            </div>
+          </div>
+        </div>
+
+        <!-- Travel & Safety -->
+        <h2 class="faq-category fade-up">Travel & Safety</h2>
+
+        <div class="accordion-item fade-up">
+          <button class="accordion-header interactive">
+            How is transportation managed during the trip?
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              All ground transportation is provided via private, chauffeur-driven luxury vehicles (such as Mercedes-Benz or BMW). For longer distances between regions, we arrange domestic business-class flights or private charter flights and helicopters depending on your itinerary and preference.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item fade-up">
+          <button class="accordion-header interactive">
+            Is it safe to travel to these destinations?
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              Guest safety is our absolute highest priority. We meticulously vet all our partners, locations, and transportation providers. You will have access to a 24/7 dedicated concierge and local guides who ensure a secure, seamless, and deeply comfortable experience throughout your journey.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive" style="color:var(--color-gold);">FAQ</a></li>
+            <li><a href="#" class="interactive">Privacy Policy</a></li>
+            <li><a href="#" class="interactive">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+  <!-- Accordion Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const accordions = document.querySelectorAll('.accordion-header');
+      
+      accordions.forEach(acc => {
+        acc.addEventListener('click', function() {
+          // Close others
+          accordions.forEach(other => {
+            if (other !== acc) {
+              other.parentElement.classList.remove('active');
+              other.nextElementSibling.style.maxHeight = null;
+            }
+          });
+
+          // Toggle current
+          const item = this.parentElement;
+          const content = this.nextElementSibling;
+          
+          item.classList.toggle('active');
+          
+          if (item.classList.contains('active')) {
+            content.style.maxHeight = content.scrollHeight + "px";
+          } else {
+            content.style.maxHeight = null;
+          }
+
+          // Refresh ScrollTrigger
+          setTimeout(() => {
+            ScrollTrigger.refresh();
+          }, 450);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

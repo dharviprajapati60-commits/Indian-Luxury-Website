@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | Curated Destinations</title>
+  <meta name="description" content="Explore India's most breathtaking luxury destinations, curated by Ananda.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&q=80&w=1600') center/cover;
+      text-align: center;
+    }
+    
+    .destinations-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--spacing-xxl);
+      margin: var(--spacing-xl) 0;
+    }
+
+    .destination-card {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      background: var(--color-dark-gray);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+    }
+    
+    .destination-card:nth-child(even) {
+      grid-template-columns: 1fr 1.5fr;
+      direction: rtl;
+    }
+    .destination-card:nth-child(even) > * {
+      direction: ltr;
+    }
+
+    .dest-img-wrap {
+      height: 100%;
+      min-height: 450px;
+      position: relative;
+      overflow: hidden;
+    }
+    .dest-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .dest-content {
+      padding: var(--spacing-xl);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .dest-title {
+      font-size: 3rem;
+      color: var(--color-ivory);
+      margin-bottom: 1rem;
+    }
+
+    .dest-desc {
+      color: var(--color-text-muted);
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .dest-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .highlight-box {
+      background: rgba(255,255,255,0.03);
+      padding: 1rem;
+      border-radius: 4px;
+      border-left: 2px solid var(--color-gold);
+    }
+    .highlight-title {
+      font-family: var(--font-heading);
+      color: var(--color-gold);
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+    .highlight-text {
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+    }
+
+    @media (max-width: 1024px) {
+      .destination-card { grid-template-columns: 1fr !important; }
+      .dest-img-wrap { min-height: 350px; }
+    }
+    @media (max-width: 768px) {
+      .dest-highlights { grid-template-columns: 1fr; }
+      .dest-content { padding: var(--spacing-lg); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive" style="color:var(--color-gold);">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">Curated</span> <span class="word">Destinations</span></h1>
+        <p class="section-subtitle fade-up">Discover India's most extraordinary landscapes and cities.</p>
+      </div>
+    </header>
+    
+    <section class="section container">
+      <div class="destinations-grid">
+        
+        <!-- Rajasthan -->
+        <div class="destination-card fade-up">
+          <div class="dest-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&q=80&w=1200" alt="Rajasthan Palace" class="parallax-img">
+          </div>
+          <div class="dest-content">
+            <h2 class="dest-title">Rajasthan</h2>
+            <p class="dest-desc">The Land of Kings. Experience unparalleled royal heritage, golden deserts, and magnificent forts that echo tales of valor. Rajasthan offers an aristocratic escape wrapped in vibrant culture.</p>
+            <div class="dest-highlights">
+              <div class="highlight-box">
+                <h3 class="highlight-title">Best Experiences</h3>
+                <p class="highlight-text">Private dinner at City Palace, Desert Glamping, Vintage car tours.</p>
+              </div>
+              <div class="highlight-box">
+                <h3 class="highlight-title">Luxury Stays</h3>
+                <p class="highlight-text">Umaid Bhawan Palace, Lake Palace Udaipur, Rambagh Palace.</p>
+              </div>
+            </div>
+            <a href="booking.html" class="btn interactive" style="align-self: flex-start;">Plan Journey</a>
+          </div>
+        </div>
+
+        <!-- Kerala -->
+        <div class="destination-card fade-up">
+          <div class="dest-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&q=80&w=1200" alt="Kerala Backwaters" class="parallax-img">
+          </div>
+          <div class="dest-content">
+            <h2 class="dest-title">Kerala</h2>
+            <p class="dest-desc">God's Own Country. A serene network of emerald backwaters, lush tea gardens, and ancient Ayurvedic traditions. Kerala is the ultimate destination for holistic wellness and tranquility.</p>
+            <div class="dest-highlights">
+              <div class="highlight-box">
+                <h3 class="highlight-title">Best Experiences</h3>
+                <p class="highlight-text">Luxury Houseboat cruising, Authentic Ayurvedic retreats, Spice plantation walks.</p>
+              </div>
+              <div class="highlight-box">
+                <h3 class="highlight-title">Luxury Stays</h3>
+                <p class="highlight-text">Kumarakom Lake Resort, Taj Bekal Resort, The Zuri.</p>
+              </div>
+            </div>
+            <a href="booking.html" class="btn interactive" style="align-self: flex-start;">Plan Journey</a>
+          </div>
+        </div>
+
+        <!-- Varanasi -->
+        <div class="destination-card fade-up">
+          <div class="dest-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1601058097561-1cede61ebdc8?auto=format&fit=crop&q=80&w=1200" alt="Varanasi Ghats" class="parallax-img">
+          </div>
+          <div class="dest-content">
+            <h2 class="dest-title">Varanasi</h2>
+            <p class="dest-desc">The Spiritual Capital. One of the oldest living cities in the world, Varanasi is a profound sensory experience of faith, life, and ancient rituals along the sacred River Ganges.</p>
+            <div class="dest-highlights">
+              <div class="highlight-box">
+                <h3 class="highlight-title">Best Experiences</h3>
+                <p class="highlight-text">Private boat for Evening Aarti, Classical music concerts, Sunrise meditation.</p>
+              </div>
+              <div class="highlight-box">
+                <h3 class="highlight-title">Luxury Stays</h3>
+                <p class="highlight-text">Taj Nadesar Palace, BrijRama Palace.</p>
+              </div>
+            </div>
+            <a href="booking.html" class="btn interactive" style="align-self: flex-start;">Plan Journey</a>
+          </div>
+        </div>
+
+        <!-- Ladakh -->
+        <div class="destination-card fade-up">
+          <div class="dest-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1589802484666-3d231b14fc0e?auto=format&fit=crop&q=80&w=1200" alt="Ladakh Mountains" class="parallax-img">
+          </div>
+          <div class="dest-content">
+            <h2 class="dest-title">Ladakh</h2>
+            <p class="dest-desc">The Land of High Passes. A breathtaking high-altitude desert featuring ancient Buddhist monasteries, pristine blue lakes, and rugged luxury for the adventurous soul.</p>
+            <div class="dest-highlights">
+              <div class="highlight-box">
+                <h3 class="highlight-title">Best Experiences</h3>
+                <p class="highlight-text">Pangong Lake luxury glamping, Private monastery tours, Snow leopard tracking.</p>
+              </div>
+              <div class="highlight-box">
+                <h3 class="highlight-title">Luxury Stays</h3>
+                <p class="highlight-text">Chamba Camp Thiksey, The Ultimate Travelling Camp.</p>
+              </div>
+            </div>
+            <a href="booking.html" class="btn interactive" style="align-self: flex-start;">Plan Journey</a>
+          </div>
+        </div>
+        
+        <!-- Goa -->
+        <div class="destination-card fade-up">
+          <div class="dest-img-wrap mask-reveal hover-distort">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&q=80&w=1200" alt="Goa Beach" class="parallax-img">
+          </div>
+          <div class="dest-content">
+            <h2 class="dest-title">Goa</h2>
+            <p class="dest-desc">Coastal Opulence. Beyond the pristine beaches lies a rich Portuguese heritage, lush spice farms, and ultra-luxury private villas offering the perfect tropical escape.</p>
+            <div class="dest-highlights">
+              <div class="highlight-box">
+                <h3 class="highlight-title">Best Experiences</h3>
+                <p class="highlight-text">Private yacht charters, Heritage walks in Fontainhas, Fine dining by the sea.</p>
+              </div>
+              <div class="highlight-box">
+                <h3 class="highlight-title">Luxury Stays</h3>
+                <p class="highlight-text">Taj Exotica, The Leela Goa, W Goa.</p>
+              </div>
+            </div>
+            <a href="booking.html" class="btn interactive" style="align-self: flex-start;">Plan Journey</a>
+          </div>
+        </div>
+
+      </div>
+      
+      <div style="text-align:center; margin-top: 4rem;">
+        <p class="text-muted" style="margin-bottom: 2rem;">Also exploring: Kashmir, Rishikesh, Agra, and more.</p>
+        <a href="contact.html" class="btn btn-solid interactive">Request Custom Itinerary</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Journeys</h4>
+          <ul>
+            <li><a href="destinations.html" class="interactive">Destinations</a></li>
+            <li><a href="experiences.html" class="interactive">Experiences</a></li>
+            <li><a href="culture.html" class="interactive">Culture & Heritage</a></li>
+            <li><a href="gallery.html" class="interactive">Visual Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Ananda</h4>
+          <ul>
+            <li><a href="about.html" class="interactive">Our Story</a></li>
+            <li><a href="about.html" class="interactive">Leadership</a></li>
+            <li><a href="blog.html" class="interactive">The Journal (Blog)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+</body>
+</html>

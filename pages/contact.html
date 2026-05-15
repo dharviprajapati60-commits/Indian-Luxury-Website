@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | Contact Us</title>
+  <meta name="description" content="Get in touch with Ananda's luxury travel curators to plan your bespoke Indian journey.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-dark-gray);
+      text-align: center;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-xl);
+      margin: var(--spacing-xl) 0;
+      align-items: start;
+    }
+
+    /* Contact Info Cards */
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .info-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      padding: 2rem;
+      border-radius: 8px;
+    }
+    .info-card h3 {
+      font-family: var(--font-heading);
+      color: var(--color-gold);
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .info-card p {
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      background: var(--color-dark-gray);
+      padding: 3rem;
+      border-radius: 8px;
+      border: 1px solid var(--glass-border);
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+    .form-label {
+      display: block;
+      color: var(--color-text-muted);
+      margin-bottom: 0.5rem;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .form-control {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      padding: 0.8rem 0;
+      color: var(--color-ivory);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      transition: border-color 0.3s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-bottom-color: var(--color-gold);
+    }
+    textarea.form-control {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    /* Map Placeholder */
+    .map-section {
+      width: 100%;
+      height: 400px;
+      background: #111;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: var(--spacing-xxl);
+      position: relative;
+    }
+    .map-placeholder-content {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-image: linear-gradient(rgba(10,10,10,0.8), rgba(10,10,10,0.8)), url('https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=1000');
+      background-size: cover;
+      color: var(--color-gold);
+      font-family: var(--font-heading);
+    }
+
+    @media (max-width: 992px) {
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-form { padding: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">Contact</span> <span class="word">Us</span></h1>
+        <p class="section-subtitle fade-up">Begin the conversation for your bespoke journey.</p>
+      </div>
+    </header>
+    
+    <section class="section container">
+      <div class="contact-grid">
+        
+        <!-- Contact Info -->
+        <div class="contact-info fade-up">
+          <div>
+            <h2 style="font-size: 2.5rem; color:var(--color-ivory); margin-bottom: 1rem; font-family:var(--font-heading);">Connect with Our Curators</h2>
+            <p style="color:var(--color-text-muted); font-size: 1.1rem; line-height: 1.6;">Our dedicated luxury travel advisors are available to assist you in designing the perfect itinerary, answering queries about our properties, or arranging exclusive private access experiences.</p>
+          </div>
+          
+          <div class="info-card">
+            <h3>Global Headquarters</h3>
+            <p>1, Taj East Gate Road, <br>Near Shilpgram, Agra 282001, <br>Uttar Pradesh, India</p>
+          </div>
+          
+          <div class="info-card">
+            <h3>Direct Inquiries</h3>
+            <p><strong>Reservations:</strong> +91 11 4150 0000</p>
+            <p><strong>Concierge:</strong> +91 11 4150 0001</p>
+            <p style="margin-top: 1rem;"><strong>Email:</strong> bespoke@ananda-luxury.com</p>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form fade-up" style="transition-delay: 0.2s;">
+          <h3 style="font-family:var(--font-heading); color:var(--color-ivory); font-size: 1.8rem; margin-bottom: 2rem;">Send an Inquiry</h3>
+          <form id="inquiryForm">
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control interactive" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control interactive" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number (Optional)</label>
+              <input type="tel" class="form-control interactive">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Interested In</label>
+              <select class="form-control interactive" style="background-color: var(--color-dark-gray);">
+                <option value="">Select an Experience</option>
+                <option value="palace">Royal Palace Stays</option>
+                <option value="wellness">Ayurveda & Wellness</option>
+                <option value="spiritual">Spiritual Journeys</option>
+                <option value="custom">Custom Bespoke Itinerary</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-control interactive" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid interactive" style="width: 100%; margin-top: 1rem;">Submit Request</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-section fade-up">
+        <div class="map-placeholder-content">
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">Interactive Map Interface</div>
+          <p style="font-family: var(--font-body); color: var(--color-ivory); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.2em;">Google Maps Integration Placeholder</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Journeys</h4>
+          <ul>
+            <li><a href="destinations.html" class="interactive">Destinations</a></li>
+            <li><a href="experiences.html" class="interactive">Experiences</a></li>
+            <li><a href="culture.html" class="interactive">Culture & Heritage</a></li>
+            <li><a href="gallery.html" class="interactive">Visual Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Ananda</h4>
+          <ul>
+            <li><a href="about.html" class="interactive">Our Story</a></li>
+            <li><a href="about.html" class="interactive">Leadership</a></li>
+            <li><a href="blog.html" class="interactive">The Journal (Blog)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive" style="color:var(--color-gold);">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+</body>
+</html>

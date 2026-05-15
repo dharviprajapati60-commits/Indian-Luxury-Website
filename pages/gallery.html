@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananda | Visual Gallery</title>
+  <meta name="description" content="Explore our curated visual gallery showcasing the beauty of luxury Indian travel.">
+  
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+  
+  <style>
+    .page-header {
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-dark-gray);
+      text-align: center;
+      border-bottom: 1px solid var(--glass-border);
+    }
+    
+    /* Filters */
+    .gallery-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: var(--spacing-lg) 0;
+    }
+    
+    .filter-btn {
+      padding: 0.5rem 1.5rem;
+      border: 1px solid var(--glass-border);
+      background: transparent;
+      color: var(--color-text-muted);
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--color-gold);
+      color: var(--color-dark);
+      border-color: var(--color-gold);
+    }
+
+    /* Masonry Gallery */
+    .masonry-grid {
+      column-count: 3;
+      column-gap: 1rem;
+      padding-bottom: var(--spacing-xxl);
+    }
+    
+    .masonry-item {
+      break-inside: avoid;
+      margin-bottom: 1rem;
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+      cursor: none; /* Let custom cursor handle it */
+      opacity: 1;
+      transform: scale(1);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    
+    .masonry-item.hidden {
+      opacity: 0;
+      transform: scale(0.8);
+      pointer-events: none;
+      display: none; /* Use display none to collapse space after transition */
+    }
+
+    .masonry-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+    
+    .masonry-item:hover img {
+      transform: scale(1.08);
+    }
+    
+    .masonry-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 10, 10, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+    
+    .masonry-item:hover .masonry-overlay {
+      opacity: 1;
+    }
+    
+    .masonry-title {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      color: var(--color-ivory);
+      transform: translateY(20px);
+      transition: transform 0.4s;
+    }
+    
+    .masonry-item:hover .masonry-title {
+      transform: translateY(0);
+    }
+
+    @media (max-width: 992px) {
+      .masonry-grid { column-count: 2; }
+    }
+    @media (max-width: 576px) {
+      .masonry-grid { column-count: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar">
+    <a href="../index.html" class="nav-brand interactive">Ananda</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="nav-link interactive">About</a></li>
+      <li><a href="experiences.html" class="nav-link interactive">Experiences</a></li>
+      <li><a href="destinations.html" class="nav-link interactive">Destinations</a></li>
+      <li><a href="gallery.html" class="nav-link interactive" style="color:var(--color-gold);">Gallery</a></li>
+      <li><a href="booking.html" class="btn interactive" style="padding: 0.5rem 1.5rem; font-size:0.8rem; border-color:var(--color-gold);">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="page-header">
+      <div>
+        <h1 class="section-title reveal-text"><span class="word">Visual</span> <span class="word">Gallery</span></h1>
+        <p class="section-subtitle fade-up">A glimpse into the extraordinary Ananda experience.</p>
+      </div>
+    </header>
+    
+    <section class="section container">
+      
+      <!-- Filters -->
+      <div class="gallery-filters fade-up">
+        <button class="filter-btn active interactive" data-filter="all">All</button>
+        <button class="filter-btn interactive" data-filter="heritage">Heritage</button>
+        <button class="filter-btn interactive" data-filter="nature">Nature</button>
+        <button class="filter-btn interactive" data-filter="wellness">Wellness</button>
+        <button class="filter-btn interactive" data-filter="food">Food</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="masonry-grid fade-up">
+        
+        <div class="masonry-item" data-category="heritage">
+          <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&q=80&w=800" alt="Palace Details">
+          <div class="masonry-overlay"><span class="masonry-title">Udaipur</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="nature">
+          <img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&q=80&w=800" alt="Himalayas">
+          <div class="masonry-overlay"><span class="masonry-title">Ladakh</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="wellness">
+          <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=800" alt="Ayurveda">
+          <div class="masonry-overlay"><span class="masonry-title">Kerala Spa</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="heritage">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&q=80&w=800" alt="Taj Mahal">
+          <div class="masonry-overlay"><span class="masonry-title">Agra</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="food">
+          <img src="https://images.unsplash.com/photo-1589301760014-d929f39ce9b1?auto=format&fit=crop&q=80&w=800" alt="Spices">
+          <div class="masonry-overlay"><span class="masonry-title">Culinary Tour</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="nature">
+          <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&q=80&w=800" alt="Backwaters">
+          <div class="masonry-overlay"><span class="masonry-title">Backwaters</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="heritage">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&q=80&w=800" alt="Fort Architecture">
+          <div class="masonry-overlay"><span class="masonry-title">Rajasthan Fort</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="food">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&q=80&w=800" alt="Indian Thali">
+          <div class="masonry-overlay"><span class="masonry-title">Royal Dining</span></div>
+        </div>
+        
+        <div class="masonry-item" data-category="wellness">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800" alt="Yoga">
+          <div class="masonry-overlay"><span class="masonry-title">Morning Yoga</span></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>ANANDA</h2>
+          <p>Elevating the Indian cultural experience to unparalleled heights of luxury, spirituality, and serenity.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Journeys</h4>
+          <ul>
+            <li><a href="destinations.html" class="interactive">Destinations</a></li>
+            <li><a href="experiences.html" class="interactive">Experiences</a></li>
+            <li><a href="culture.html" class="interactive">Culture & Heritage</a></li>
+            <li><a href="gallery.html" class="interactive">Visual Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About Ananda</h4>
+          <ul>
+            <li><a href="about.html" class="interactive">Our Story</a></li>
+            <li><a href="about.html" class="interactive">Leadership</a></li>
+            <li><a href="blog.html" class="interactive">The Journal (Blog)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support & Legal</h4>
+          <ul>
+            <li><a href="contact.html" class="interactive">Contact Us</a></li>
+            <li><a href="faq.html" class="interactive">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ananda Luxury Experiences. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/animations.js"></script>
+
+  <!-- Gallery Filtering Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('.masonry-item');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Remove active class from all
+          filterBtns.forEach(b => b.classList.remove('active'));
+          // Add to current
+          btn.classList.add('active');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          items.forEach(item => {
+            if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+              item.style.display = 'block';
+              setTimeout(() => {
+                item.classList.remove('hidden');
+              }, 50);
+            } else {
+              item.classList.add('hidden');
+              setTimeout(() => {
+                if(item.classList.contains('hidden')) {
+                  item.style.display = 'none';
+                }
+              }, 400); // Wait for transition
+            }
+          });
+          
+          // Re-trigger scrolltrigger refresh in case layout changes height
+          setTimeout(() => {
+            ScrollTrigger.refresh();
+          }, 500);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
